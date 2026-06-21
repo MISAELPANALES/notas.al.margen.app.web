@@ -1,0 +1,7 @@
+node_modules/
+notas-al-margen/node_modules/
+.next/
+out/
+build/
+dist/
+.DS_Store

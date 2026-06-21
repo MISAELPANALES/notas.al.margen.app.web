@@ -1,0 +1,17 @@
+# Salidas de compilación
+.next/
+out/
+build/
+dist/
+
+# Dependencias
+node_modules/
+
+# Archivos de configuración locales y variables
+.env*.local
+.env
+
+# Archivos de bloqueo de paquetes
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
